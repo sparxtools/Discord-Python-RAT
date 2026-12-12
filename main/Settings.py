@@ -1,0 +1,2 @@
+bot_token ="<INSERT YOUR BOT TOKEN>"
+guild_id = <ID OF YOUR DISCORD-SERVER>
